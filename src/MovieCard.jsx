@@ -7,7 +7,7 @@ function MovieCard({movie}) {
 
       <img src={movie.Poster} alt={movie.Title} width="200" />
 
-      <h2>{movie.Title}</h2>
+      <h2 className='text-danger'>{movie.Title}</h2>
 
       <p><b>Release Year:</b> {movie.Year}</p>
 

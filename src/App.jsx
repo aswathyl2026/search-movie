@@ -35,7 +35,7 @@ function App() {
   return (
     <div style={{ textAlign: "center" }}>
 
-      <h1>Movie Search App</h1>
+      <h1 className='text-success'>Movie Search App</h1>
 
       <SearchBar setTitle={setTitle} />
 
